@@ -1,0 +1,8 @@
+{
+  "name": "Unique Enterprises",
+  "description": "Monochrome architectural real estate brokerage platform for Unique Enterprises, founded by Irfan Sayyed and created by Arshan Sayyed. Buy, sell, and rent 1BHK to 4BHK residences with specialized dashboards, lead tracking, automated email match alerts, and real-time analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
